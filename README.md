@@ -194,8 +194,10 @@ activity:
 
 <img width="1870" height="1055" alt="Screenshot 2026-12-01 085946" src="https://github.com/user-attachments/assets/3ec792f4-cdf4-4352-b09a-267877613a59" />
 
+<img width="1080" height="2436" alt="Screenshot_20261202-215759 jpg" src="https://github.com/user-attachments/assets/4d99e7aa-10dd-4169-8464-968440569dfd" />
 
 
+<img width="1080" height="2436" alt="Screenshot_20261202-215820 jpg" src="https://github.com/user-attachments/assets/1a516ab8-01f2-465e-b83f-41f60a9f1400" />
 
 
 ## RESULT
